@@ -1,0 +1,26 @@
+# Permissions for remotecursor_admin IAM role
+# This file defines what permissions the role should have
+
+# AWS Managed Policies (by ARN)
+# These are pre-built policies from AWS
+managed_policies:
+  # EC2 full access for creating and managing instances
+  - arn:aws:iam::aws:policy/AmazonEC2FullAccess
+
+# Inline Policies (custom policies)
+# These are custom policy documents defined here
+inline_policies:
+  # Additional EC2 permissions if needed beyond managed policies
+  # This section can be used for more granular control
+  # Example:
+  # - name: CustomEC2Policy
+  #   document:
+  #     Version: "2012-10-17"
+  #     Statement:
+  #       - Effect: Allow
+  #         Action:
+  #           - ec2:Describe*
+  #           - ec2:RunInstances
+  #           - ec2:ModifyInstanceAttribute
+  #         Resource: "*"
+
